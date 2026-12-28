@@ -1,0 +1,9 @@
+{
+  "Invalid JSON": "",
+  "Invalid YAML": "",
+  "Error parsing the code: {{error}}": "",
+  "Error parsing the code. Please verify it's valid YAML or JSON!": "",
+  "New Object": "",
+  "Loading editor": "",
+  "This will discard your changes in the editor. Do you want to proceed?": ""
+}

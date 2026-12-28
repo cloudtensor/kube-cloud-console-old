@@ -1,0 +1,17 @@
+{
+  "name": "cloud-portal",
+  "version": "1.0.0",
+  "displayName": "云资源管理门户",
+  "description": "Kube-OVN 云资源管理插件，提供 VPC、子网、负载均衡、NAT 网关等云网络资源的可视化管理",
+  "author": "Cloud Portal Team",
+  "icon": "https://raw.githubusercontent.com/headlamp-k8s/headlamp/main/docs/images/logo.svg",
+  "homepage": "https://github.com/cloud-portal/headlamp-plugin",
+  "repository": "https://github.com/cloud-portal/headlamp-plugin",
+  "license": "Apache-2.0",
+  "engines": {
+    "headlamp": ">=0.39.0"
+  },
+  "dependencies": {
+    "antd": "^5.15.0"
+  }
+}

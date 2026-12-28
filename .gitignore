@@ -1,0 +1,22 @@
+# 第三方依赖
+node_modules/
+.pnp
+.pnp.js
+
+# 构建、打包与测试产物
+dist/
+build/
+coverage/
+*.tgz
+*.tar.gz
+
+# 缓存与中间文件
+.eslintcache
+*.tsbuildinfo
+*.log
+.vite/
+.cache/
+.DS_Store
+
+# 本地工具状态（任意层级）
+opencode.db*
